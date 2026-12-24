@@ -1,0 +1,65 @@
+/**
+ * Raptora Captcha Styles
+ * 
+ * @package Raptora
+ */
+
+.raptora-captcha-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.raptora-captcha-image {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+    padding: 2px;
+}
+
+.raptora-refresh-captcha {
+    cursor: pointer;
+    width: 22px;
+    height: 22px;
+    font-size: 22px;
+    color: #555;
+    transition: color 0.2s ease;
+}
+
+.raptora-refresh-captcha:hover {
+    color: #0073aa;
+}
+
+.raptora-refresh-captcha.spinner {
+    background-position: center;
+    float: none;
+    margin: 0;
+}
+
+.raptora-captcha-input {
+    min-width: 180px;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.raptora-captcha-input:focus {
+    border-color: #0073aa;
+    outline: none;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .raptora-captcha-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .raptora-captcha-input {
+        min-width: 100%;
+        box-sizing: border-box;
+    }
+}
